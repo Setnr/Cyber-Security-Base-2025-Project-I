@@ -1,0 +1,20 @@
+<h2>Enter your key to get your saved message</h2>
+
+<form method="post">
+    <!--- {% csrf_token %} --->
+    <input id="key" name="key"></input>
+    <button>submit</button>
+</form>
+
+{% if messages is not None %}
+    {% if messages %}
+        <h3>Messages:</h3>
+        <ul>
+            {% for key, m in messages %}
+                <li>{{ m }}</li>
+            {% endfor %}
+        </ul>
+    {% else %}
+    <p>No messages found for that key.</p>
+    {% endif %}
+{% endif %}
