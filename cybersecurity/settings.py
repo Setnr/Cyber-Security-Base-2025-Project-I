@@ -103,6 +103,7 @@ AUTH_PASSWORD_VALIDATORS = [
 # https://docs.djangoproject.com/en/3.2/topics/auth/passwords/
 PASSWORD_HASHERS = [
     "django.contrib.auth.hashers.UnsaltedMD5PasswordHasher",
+    #"django.contrib.auth.hashers.PBKDF2PasswordHasher",
 ]
 
 # Internationalization
